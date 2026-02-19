@@ -1,0 +1,23 @@
+**Contenu** :
+```
+# Exécutables
+tadmor
+erraid
+
+# Fichiers objets
+*.o
+*.a
+
+# Fichiers temporaires
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Répertoires de test
+/tmp/
+test-run/
+
+# Dépendances
+*.d
+.sy5-2025-2026-projet-erraid-autotests.nosync
